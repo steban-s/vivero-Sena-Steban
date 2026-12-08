@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import {Vivero} from './vivero/vivero';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Vivero],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
